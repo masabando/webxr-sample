@@ -8,6 +8,6 @@ export default defineConfig({
   plugins: [react(), tailwindcss(), basicSsl()],
   server: {
     host: true,
-    allowedHosts: ['bmini.local']
+    allowedHosts: ['bmini.local', "mair.local"]
   }
 })
